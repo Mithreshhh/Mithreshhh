@@ -59,7 +59,7 @@ Sometimes it’s smooth, sometimes messy, but always fun.
 
 ---
 
-### 🚀 What I’m Focused On  
+ 🚀 What I’m Focused On  
 ✔ Building modern full-stack apps with **Next.js + Node.js**  
 ✔ Strengthening **Machine Learning & AI fundamentals**  
 ✔ Exploring **scalable cloud deployment with Docker**  
