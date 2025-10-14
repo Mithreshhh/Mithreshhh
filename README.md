@@ -47,7 +47,7 @@ Sometimes it’s smooth, sometimes messy, but always fun.
 ---
 
 ### 📊 GitHub Stats:
-### 📊 GitHub Stats:
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mithreshhh&show_icons=true&theme=tokyonight" alt="Mithreshhh’s GitHub stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mithreshhh&theme=tokyonight" alt="Mithreshhh’s streak stats" width="48%" />
